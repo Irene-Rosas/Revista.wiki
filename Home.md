@@ -1,2 +1,6 @@
 **FrikiJuegos** es tu revista de confianza para seguir todas las noticias sobre videojuegos en tus dispositivos favoritos, PC y consolas. ¡Descubre las últimas novedades!
 
+![Imagen](https://64.media.tumblr.com/f5ff61fa11f27c669111f503ea37c7f4/26827cea96825974-9a/s1280x1920/60c25aca0cd25ce2667e364f4ff6f38579e9643d.gif)
+
+![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)
+
