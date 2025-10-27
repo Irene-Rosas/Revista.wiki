@@ -1,5 +1,7 @@
 # Lanzamientos del mes
 
+![Hyrule Warriors](https://www.gamerfocus.co/wp-content/uploads/2025/09/hyrule-warriors-age-of-imprisonment.jpg)
+
 4/11/2025
 
 **Age of Empires IV - PS5**
@@ -49,6 +51,8 @@ Género: Lucha / Lucha 3D
 
 ### Eventos importantes
 
+![Paris Games Week](https://blog.ticketmaster.fr/wp-content/uploads/2025/06/PGW_2025_visuelweb_ticketmaster_1200x630-738x415.jpg.webp)
+
 **Paris Games Week**
 
 La Paris Games Week 2025 se celebra del 30 de octubre al 2 de noviembre en Paris Expo, Porte de Versailles. La edición de este año incluirá eventos nocturnos, un área familiar y una gran Gala TCG con licencias como Pokémon, Yu-Gi-Oh! y Magic. También contará con la final del EMEA Masters de League of Legends, y la presencia del dúo musical Bigflo & Oli. 
@@ -66,3 +70,5 @@ Bigflo & Oli: El dúo de rap francés actuará en el Gran Escenario, con un conc
 Familia y educación: Un área familiar con juegos, talleres digitales y consejos para un juego responsable.
 Final de EMEA Masters: La final de League of Legends se celebrará en el Dôme de París durante el evento, con entrada combinada disponible.
 * [Limit Zero Breakers](https://www.google.com/search?q=Limit+Zero+Breakers&oq=Actualidad+gamer+noviembre+2025&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigAdIBCDgzMDZqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8&mstk=AUtExfDeUBmmDyDb0d0ehLdCTXxJ26jq7qbjW-98QlTKuRlTjK2Cwphfazr-6eI6foG1fOuL3-N6mMjQgNX_SOUKCA3gDlZb3suSeK_wUn8TzGUjKAkQDEQAYswuFLg3BcjlTCA&csui=3&ved=2ahUKEwjx1KyY1bKQAxXhVKQEHdm_B_gQgK4QegQIBRAG): El nuevo título de NCSOFT tendrá una demo jugable durante el evento.
+
+![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)
