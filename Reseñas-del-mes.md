@@ -1,5 +1,7 @@
 Estos son los mejores juegos de octubre 2025: lanzamientos imprescindibles en un mes lleno de juegazos muy esperados.
 
+![Ghost of Yotei](https://cdn.dlcompare.com/others_jpg/upload/news/image/ghost-of-yotei-storage-requireme-9014d5c5-image-61067d5b1.jpg.webp)
+
 # Ghost of Yotei
 
 * Plataformas: PS5
