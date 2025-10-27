@@ -24,3 +24,18 @@ La LEC Versus incluirá a los campeones de verano de EMEA Masters 2025 y al equi
 Los splits de primavera y verano tendrán el mismo formato: Liguilla de una sola vuelta al mejor de tres y eliminatorias al mejor de cinco. Los dos finalistas del split de primavera de la LEC se clasificarán para el MSI y los tres primeros equipos del split de verano se clasificarán para el Mundial.
 
 ![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)
+
+# Participación de la comunidad
+
+### Fanart
+
+![Ghost of Yotei](https://cdna.artstation.com/p/assets/images/images/080/456/386/large/jeremmya-devin-ghostofyotei.jpg?1727639127)
+
+> Fanart de Ghost of Yotei por **Jeremmya Devin** en [ArtStation](https://www.artstation.com/artwork/x3D5yX)
+
+
+![Silksong](https://cdna.artstation.com/p/assets/images/images/081/846/526/large/guillaume-vieugue-hollowknight-silksong-guillaumevieugue.jpg?1731402610)
+
+> Fanart de Silksong por **Guillaume VIEUGUE** en [ArtStation](https://www.artstation.com/artwork/NqaQW1)
+
+![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)
