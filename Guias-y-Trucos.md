@@ -38,7 +38,9 @@ Es fundamental que, desde un principio, comprendas el mapa del mundo, dado que a
 
 Además, es recomendable que marques las zonas con misiones activas, y también vayas observando los cambios entre el día y la noche y las distintas estaciones para realizar marcadores específicos.
 
-# Sobrevive a Elden Ring: 23 trucos, secretos y consejos que me habría gustado saber antes de empezar a jugar
+# Sobrevive a Elden Ring: trucos, secretos y consejos que me habría gustado saber antes de empezar a jugar
+![1366_2000](https://github.com/user-attachments/assets/1cb06383-6832-4764-99bf-e0bb40ad3a4f)
+
 
 El día ha llegado, Sinluz. Es el momento de que te internes el mundo de Elden Ring durante horas y no salgas de él hasta haber llegado al Árbol Áureo. Por ello, aquí tienes los trucos, secretos y consejos para que no te pille desprevenido un monstruo al doblar la esquina.
 
