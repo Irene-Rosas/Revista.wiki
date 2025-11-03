@@ -38,6 +38,8 @@ Es fundamental que, desde un principio, comprendas el mapa del mundo, dado que a
 
 Además, es recomendable que marques las zonas con misiones activas, y también vayas observando los cambios entre el día y la noche y las distintas estaciones para realizar marcadores específicos.
 
+![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)
+
 # Sobrevive a Elden Ring: trucos, secretos y consejos que me habría gustado saber antes de empezar a jugar
 ![1366_2000](https://github.com/user-attachments/assets/1cb06383-6832-4764-99bf-e0bb40ad3a4f)
 
