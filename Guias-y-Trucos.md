@@ -38,4 +38,44 @@ Es fundamental que, desde un principio, comprendas el mapa del mundo, dado que a
 
 Además, es recomendable que marques las zonas con misiones activas, y también vayas observando los cambios entre el día y la noche y las distintas estaciones para realizar marcadores específicos.
 
+# Sobrevive a Elden Ring: 23 trucos, secretos y consejos que me habría gustado saber antes de empezar a jugar
+
+El día ha llegado, Sinluz. Es el momento de que te internes el mundo de Elden Ring durante horas y no salgas de él hasta haber llegado al Árbol Áureo. Por ello, aquí tienes los trucos, secretos y consejos para que no te pille desprevenido un monstruo al doblar la esquina.
+
+## Los primeros pasos en las Tierras Intermedias
+
+Una vez comiences a acumular runas, tocará ir subiendo de nivel gracias a la ayuda de Melina, pero presta atención. Únicamente sube los atributos adecuados, ya que no te vale de demasiado aumentar la destreza para usar un arma si luego no tienes mucha fuerza. Lo mismo se puede aplicar para las magias, así como puedes evitar acumular una cantidad enorme de vida si luego usas amuletos para incrementarla.
+
+## Llévate uno de los objetos iniciales
+
+Un pequeño despiste puede producirse en cuanto le das a comenzar partida. En el selector de personaje puedes escoger entre varios objetos iniciales que te servirán de gran ayuda. Busca el que más se adecúe a lo que necesites, pero el Medallón de Ambar Carmesí es un buen reclamo inicial para aumentar la vida.
+
+## No te frustres con las muertes
+
+Ten perfectamente claro que vas a morir una barbaridad de veces. Elden Ring es muy largo, te llevará decenas de horas completarlo y mucho más verlo absolutamente todo. Hay que mantener la cabeza fría en los enfrentamientos contra jefes y saber cómo abordar las situaciones. Utiliza los fallos para encontrar debilidades en los enemigos y así mejorar la próxima vez.
+
+## Utiliza el salto
+
+Uno de los grandes añadidos por parte de From Software. Ahora puedes saltar, lo cual es fundamental durante los combates y fuera de ellos. Si saltas con ataques, acabarás rompiendo la guardia del rival, momento en el que podrás asestarle un golpe crítico. A nivel de exploración es vital hacerte valer de Torrentera y aprovechar para llegar a cada cornisa para descubrir objetos o caminos nuevos.
+
+## Activa los lugares de Gracia
+
+No te preocupes tanto en este sentido. Los lugares de Gracia actúan como las clásicas hogueras de Dark Souls, siendo invulnerable en ellas, con un menú amplificado para organizarte y el último lugar en el que revivirás. En cuanto veas uno, acércate y actívalo. Además, te ayuda con sus estelas apuntando qué camino debes tomar.
+
+## Activa los altares de invocación
+
+No es ninguna vergüenza recibir ayuda del exterior. Los altares de invocación son esas pequeñas figuras crucificadas y sirven para que puedes usar el Remedio de Dedo Doblado. De esta forma, revelarás las marcas de otros jugadores dispuestos a ayudarte en los combates.
+
+## Usa los marcadores en el mapa
+
+El mapa de Elden Ring está lleno de detalles y muestra pistas sobre lugares interesantes. Sin embargo, nunca deja un recordatorio de dónde están los mercaderes, herreros y otros puntos de interés. Tienes multitud de marcadores para usar, colócalos en puntos estratégicos y usa las balizas para guiarte gracias a la brújula del mapa.
+
+## Apúntate las misiones secundarias
+
+A menos que recibas una carta o papel al respecto, lo mejor que puedes hacer es apuntarte todas las tareas que te encarguen. Son muchas y no quedan registradas en ningún menú, así que tira de papel o móvil y anota todo lo interesante que digas. Hazme caso, porque puede ser que un NPC te envíe a algún lugar y cuando vuelvas a hablar con él, ya no hará referencia a tu destino.
+
+## Consigue los fragmentos de mapa
+
+No son tan difíciles de encontrar. En cuanto llegues a zonas nuevas como Caelid, Leyndell o Liurnia, rápidamente hazte con los trozos de mapa. Si despliegas el que ya tienes, verás que en algún punto de la zona que no has desbloqueado aparece un bloque de piedra grande con el mapa nuevo. Ve hacia él y tendrás una nueva perspectiva de la región.
+
 ![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)![Divisor](https://64.media.tumblr.com/2eb0e47dd6e68cfc5f25f0cbd4724969/4160be3cc2b84620-66/s250x400/37b606ec662e2bcefbc1870d7996be791c6754e4.gifv)
